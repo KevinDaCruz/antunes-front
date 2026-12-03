@@ -5,6 +5,7 @@ import { useAuth } from "../hooks/useAuth";
 import { HEADER_CATEGORIES } from "../constants/navigation";
 import { apiRequest, ApiError } from "../utils/apiClient";
 import SeoHead from "../components/SeoHead";
+import Select from "../components/Select";
 import EmailVerificationNotice from "../components/EmailVerificationNotice";
 import ProductVisual from "../components/ProductVisual";
 import ConditionBadge from "../components/ConditionBadge";
@@ -276,45 +277,35 @@ function Sell() {
               <label htmlFor="productCategory" className="label">
                 Catégorie
               </label>
-              <select
-                className="field"
+              <Select
                 id="productCategory"
                 value={formValues.category}
-                onChange={(event) =>
-                  handleFieldChange("category", event.target.value)
+                onChange={(nextValue) =>
+                  handleFieldChange("category", nextValue)
                 }
-              >
-                <option value="" disabled>
-                  Choisir une catégorie
-                </option>
-                {HEADER_CATEGORIES.map((categoryOption) => (
-                  <option key={categoryOption} value={categoryOption}>
-                    {categoryOption}
-                  </option>
-                ))}
-              </select>
+                placeholder="Choisir une catégorie"
+                options={HEADER_CATEGORIES.map((option) => ({
+                  value: option,
+                  label: option,
+                }))}
+              />
             </div>
             <div>
               <label htmlFor="productCondition" className="label">
                 État
               </label>
-              <select
-                className="field"
+              <Select
                 id="productCondition"
                 value={formValues.condition}
-                onChange={(event) =>
-                  handleFieldChange("condition", event.target.value)
+                onChange={(nextValue) =>
+                  handleFieldChange("condition", nextValue)
                 }
-              >
-                <option value="" disabled>
-                  Choisir un état
-                </option>
-                {CONDITIONS.map((conditionOption) => (
-                  <option key={conditionOption} value={conditionOption}>
-                    {conditionOption}
-                  </option>
-                ))}
-              </select>
+                placeholder="Choisir un état"
+                options={CONDITIONS.map((option) => ({
+                  value: option,
+                  label: option,
+                }))}
+              />
             </div>
           </div>
 

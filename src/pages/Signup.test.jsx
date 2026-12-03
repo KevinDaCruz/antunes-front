@@ -14,13 +14,13 @@ const listProductsRoute = {
   handler: () => ({ status: 200, json: { products: [] } }),
 };
 
-function renderSignupRouter() {
+function renderSignupRouter(initialEntry = "/signup") {
   const router = createMemoryRouter(
     [
       { path: "/signup", element: <Signup /> },
       { path: "/account", element: <div>Espace compte</div> },
     ],
-    { initialEntries: ["/signup"] },
+    { initialEntries: [initialEntry] },
   );
 
   return render(
@@ -128,5 +128,17 @@ describe("Signup", () => {
     await user.click(screen.getByRole("button", { name: "Créer un compte" }));
 
     expect(await screen.findByText("Espace compte")).toBeInTheDocument();
+  });
+
+  it("reminds why an account is needed when the visitor came from a listing", () => {
+    globalThis.fetch = createApiMock([listProductsRoute]);
+    renderSignupRouter({
+      pathname: "/signup",
+      state: { from: { pathname: "/product/42" }, reason: "buy" },
+    });
+
+    expect(screen.getByRole("status")).toHaveTextContent(
+      "Crée ton compte gratuitement pour acheter cet article.",
+    );
   });
 });

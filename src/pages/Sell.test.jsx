@@ -106,8 +106,10 @@ describe("Sell", () => {
 
     await user.type(screen.getByLabelText("Nom du produit"), "Manette Xbox");
     await user.type(screen.getByLabelText("Marque"), "Microsoft");
-    await user.selectOptions(screen.getByLabelText("État"), "Neuf");
-    await user.selectOptions(screen.getByLabelText("Catégorie"), "Manettes");
+    await user.click(screen.getByLabelText("État"));
+    await user.click(screen.getByRole("option", { name: "Neuf" }));
+    await user.click(screen.getByLabelText("Catégorie"));
+    await user.click(screen.getByRole("option", { name: "Manettes" }));
     await user.type(screen.getByLabelText("Prix"), "40");
 
     await user.click(screen.getByRole("button", { name: "Publier l'annonce" }));

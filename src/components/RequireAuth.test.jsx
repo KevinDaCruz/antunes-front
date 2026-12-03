@@ -2,7 +2,14 @@ import { afterEach, describe, expect, it } from "vitest";
 import { render, screen } from "@testing-library/react";
 import { createMemoryRouter, RouterProvider } from "react-router-dom";
 import { AuthProvider } from "../context/AuthContext";
+import { useLocation } from "react-router-dom";
 import RequireAuth from "./RequireAuth";
+
+// Affiche la page d'origine transmise à la connexion.
+function LoginProbe() {
+  const location = useLocation();
+  return <div>Page de connexion depuis {location.state?.from?.pathname}</div>;
+}
 import { createApiMock } from "../test/mockApi";
 import { DEMO_USER, FAKE_TOKEN } from "../test/fixtures";
 
@@ -13,7 +20,7 @@ function renderProtectedRouter(initialPath = "/protected") {
         element: <RequireAuth />,
         children: [{ path: "/protected", element: <div>Contenu protégé</div> }],
       },
-      { path: "/login", element: <div>Page de connexion</div> },
+      { path: "/login", element: <LoginProbe /> },
     ],
     { initialEntries: [initialPath] },
   );
@@ -36,7 +43,9 @@ describe("RequireAuth", () => {
 
     renderProtectedRouter();
 
-    expect(screen.getByText("Page de connexion")).toBeInTheDocument();
+    expect(
+      screen.getByText("Page de connexion depuis /protected"),
+    ).toBeInTheDocument();
   });
 
   it("lets an authenticated user through", async () => {

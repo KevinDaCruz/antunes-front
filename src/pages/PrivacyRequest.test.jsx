@@ -39,9 +39,9 @@ describe("PrivacyRequest", () => {
       screen.getByLabelText("Adresse e-mail concernée"),
       "client@example.com",
     );
-    await user.selectOptions(
-      screen.getByLabelText("Ta demande"),
-      "Supprimer mes données",
+    await user.click(screen.getByLabelText("Ta demande"));
+    await user.click(
+      screen.getByRole("option", { name: "Supprimer mes données" }),
     );
     await user.click(
       screen.getByRole("button", { name: "Envoyer ma demande" }),

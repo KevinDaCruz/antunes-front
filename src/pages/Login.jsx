@@ -5,6 +5,7 @@ import AuthLayout from "../components/AuthLayout";
 import { useAuth } from "../hooks/useAuth";
 import SeoHead from "../components/SeoHead";
 import PasswordInput from "../components/PasswordInput";
+import { getLoginReason, getReturnPath } from "../utils/loginReason";
 
 function Login() {
   const { login } = useAuth();
@@ -15,6 +16,8 @@ function Login() {
   const [password, setPassword] = useState("");
   const [errorMessage, setErrorMessage] = useState("");
   const successMessage = location.state?.message;
+  // Pourquoi le visiteur arrive ici : page réservée ou action sur une annonce.
+  const loginReason = getLoginReason(location.state);
 
   async function handleSubmit(event) {
     event.preventDefault();
@@ -26,8 +29,7 @@ function Login() {
       return;
     }
 
-    const redirectTo = location.state?.from?.pathname ?? "/account";
-    navigate(redirectTo, { replace: true });
+    navigate(getReturnPath(location.state, "/account"), { replace: true });
   }
 
   return (
@@ -53,6 +55,15 @@ function Login() {
           },
         ]}
       >
+        {loginReason ? (
+          <div className="alert-info mb-6 flex items-start gap-3" role="status">
+            <LockKeyhole
+              className="mt-0.5 size-5 shrink-0"
+              aria-hidden="true"
+            />
+            <p>{loginReason}</p>
+          </div>
+        ) : null}
         <p className="eyebrow">
           <LockKeyhole className="size-3.5" aria-hidden="true" />
           Connexion sécurisée
@@ -60,7 +71,9 @@ function Login() {
         <h1 className="mt-4 text-5xl">Connexion</h1>
         <p className="mt-2 font-medium text-ink-soft">
           Pas encore de compte ?{" "}
-          <Link to="/signup" className="link">
+          {/* La raison et la page d'origine suivent le visiteur s'il
+              choisit de créer un compte. */}
+          <Link to="/signup" state={location.state} className="link">
             Inscris-toi gratuitement
           </Link>
         </p>

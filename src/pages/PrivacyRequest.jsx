@@ -4,6 +4,7 @@ import { useAuth } from "../hooks/useAuth";
 import { apiRequest, ApiError } from "../utils/apiClient";
 import { PRIVACY_REQUEST_TYPES } from "../constants/legal";
 import SeoHead from "../components/SeoHead";
+import Select from "../components/Select";
 
 // Formulaire d'exercice des droits RGPD, accessible même sans compte.
 function PrivacyRequest() {
@@ -98,20 +99,12 @@ function PrivacyRequest() {
             <label htmlFor="privacy-type" className="label">
               Ta demande
             </label>
-            <select
-              className="field"
+            <Select
               id="privacy-type"
               value={formValues.type}
-              onChange={(event) =>
-                handleFieldChange("type", event.target.value)
-              }
-            >
-              {PRIVACY_REQUEST_TYPES.map((requestType) => (
-                <option key={requestType.value} value={requestType.value}>
-                  {requestType.label}
-                </option>
-              ))}
-            </select>
+              onChange={(nextValue) => handleFieldChange("type", nextValue)}
+              options={PRIVACY_REQUEST_TYPES}
+            />
           </div>
 
           <div>

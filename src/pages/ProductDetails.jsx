@@ -96,7 +96,7 @@ function ProductDetails() {
   async function handleBuyNow() {
     if (!isAuthenticated) {
       // Après la connexion, la page Login ramène le visiteur sur l'annonce.
-      navigate("/login", { state: { from: location } });
+      navigate("/login", { state: { from: location, reason: "buy" } });
       return;
     }
 
@@ -122,7 +122,7 @@ function ProductDetails() {
 
   function handleToggleFavorite() {
     if (!isAuthenticated) {
-      navigate("/login", { state: { from: location } });
+      navigate("/login", { state: { from: location, reason: "favorite" } });
       return;
     }
 
@@ -132,7 +132,7 @@ function ProductDetails() {
   async function handleContactSeller() {
     if (!isAuthenticated) {
       // Après la connexion, la page Login ramène le visiteur sur l'annonce.
-      navigate("/login", { state: { from: location } });
+      navigate("/login", { state: { from: location, reason: "contact" } });
       return;
     }
 

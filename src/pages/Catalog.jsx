@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { SlidersHorizontal } from "lucide-react";
 import ProductCard from "../components/ProductCard";
+import Select from "../components/Select";
 import SeoHead from "../components/SeoHead";
 import { useProducts } from "../hooks/useProducts";
 import { HEADER_CATEGORIES } from "../constants/navigation";
@@ -150,36 +151,34 @@ function Catalog() {
             <label htmlFor="condition" className="label">
               État
             </label>
-            <select
+            <Select
               id="condition"
-              className="field"
               value={condition}
-              onChange={(event) =>
-                updateFilter("condition", event.target.value)
-              }
-            >
-              <option value="">Tous</option>
-              {CONDITIONS.map((conditionOption) => (
-                <option key={conditionOption} value={conditionOption}>
-                  {conditionOption}
-                </option>
-              ))}
-            </select>
+              onChange={(nextValue) => updateFilter("condition", nextValue)}
+              options={[
+                { value: "", label: "Tous" },
+                ...CONDITIONS.map((option) => ({
+                  value: option,
+                  label: option,
+                })),
+              ]}
+            />
           </div>
           <div>
             <label htmlFor="sort" className="label">
               Trier par
             </label>
-            <select
+            <Select
               id="sort"
-              className="field"
               value={sortBy}
-              onChange={(event) => updateFilter("sort", event.target.value)}
-            >
-              <option value="recent">{SORT_LABELS.recent}</option>
-              <option value="priceAsc">{SORT_LABELS.priceAsc}</option>
-              <option value="priceDesc">{SORT_LABELS.priceDesc}</option>
-            </select>
+              onChange={(nextValue) => updateFilter("sort", nextValue)}
+              options={Object.entries(SORT_LABELS).map(
+                ([sortValue, label]) => ({
+                  value: sortValue,
+                  label,
+                }),
+              )}
+            />
           </div>
           <button
             className="btn-white w-full"

@@ -19,6 +19,7 @@ function renderLoginRouter(initialEntry = "/login") {
     [
       { path: "/login", element: <Login /> },
       { path: "/account", element: <div>Espace compte</div> },
+      { path: "/sell", element: <div>Formulaire de dépôt</div> },
     ],
     { initialEntries: [initialEntry] },
   );
@@ -104,5 +105,47 @@ describe("Login", () => {
         "Ton mot de passe a bien été réinitialisé. Tu peux te reconnecter.",
       ),
     ).toBeInTheDocument();
+  });
+
+  it("explains why the visitor must log in, then takes him back", async () => {
+    globalThis.fetch = createApiMock([
+      listProductsRoute,
+      {
+        method: "POST",
+        pattern: /^\/auth\/login$/,
+        handler: () => ({
+          status: 200,
+          json: { user: DEMO_USER, token: FAKE_TOKEN },
+        }),
+      },
+    ]);
+    const user = userEvent.setup();
+    renderLoginRouter({
+      pathname: "/login",
+      state: { from: { pathname: "/sell" } },
+    });
+
+    expect(screen.getByRole("status")).toHaveTextContent(
+      "Pour vendre un article, connecte-toi à ton compte.",
+    );
+    expect(
+      screen.getByRole("link", { name: "Inscris-toi gratuitement" }),
+    ).toBeInTheDocument();
+
+    await user.type(
+      screen.getByLabelText("Adresse e-mail"),
+      "kevin@example.com",
+    );
+    await user.type(screen.getByLabelText("Mot de passe"), "azerty123");
+    await user.click(screen.getByRole("button", { name: "Se connecter" }));
+
+    expect(await screen.findByText("Formulaire de dépôt")).toBeInTheDocument();
+  });
+
+  it("shows no explanation when the visitor came on his own", () => {
+    globalThis.fetch = createApiMock([listProductsRoute]);
+    renderLoginRouter();
+
+    expect(screen.queryByRole("status")).not.toBeInTheDocument();
   });
 });

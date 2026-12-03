@@ -1,7 +1,9 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import userEvent from "@testing-library/user-event";
 import { renderWithProviders, screen, waitFor } from "../test/test-utils";
+import { Route, Routes, useLocation } from "react-router-dom";
 import ProductCard from "./ProductCard";
+import { getLoginReason, getReturnPath } from "../utils/loginReason";
 import { createApiMock } from "../test/mockApi";
 import { DEMO_USER, FAKE_TOKEN } from "../test/fixtures";
 
@@ -60,6 +62,37 @@ describe("ProductCard", () => {
       expect.stringContaining("/favorites"),
       expect.anything(),
     );
+  });
+
+  it("tells the logged-out visitor why he must log in, and where he will return", async () => {
+    globalThis.fetch = createApiMock([listProductsRoute]);
+    const user = userEvent.setup();
+
+    function LoginProbe() {
+      const location = useLocation();
+      return (
+        <p>
+          {getLoginReason(location.state)} Retour :{" "}
+          {getReturnPath(location.state, "/account")}
+        </p>
+      );
+    }
+
+    renderWithProviders(
+      <Routes>
+        <Route path="/catalog" element={<ProductCard product={product} />} />
+        <Route path="/login" element={<LoginProbe />} />
+      </Routes>,
+      { route: "/catalog?condition=Neuf" },
+    );
+
+    await user.click(
+      screen.getByRole("button", { name: "Ajouter l'article aux favoris" }),
+    );
+
+    expect(
+      screen.getByText(/Pour ajouter un article à tes favoris/),
+    ).toHaveTextContent("Retour : /catalog?condition=Neuf");
   });
 
   it("toggles favorite state for an authenticated user", async () => {

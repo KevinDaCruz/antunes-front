@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useProducts } from "../hooks/useProducts";
 import { useAuth } from "../hooks/useAuth";
 import { Heart } from "lucide-react";
@@ -11,6 +11,7 @@ function ProductCard({ product }) {
   const { isFavorite, toggleFavorite } = useProducts();
   const { isAuthenticated } = useAuth();
   const navigate = useNavigate();
+  const location = useLocation();
   const productIsFavorite = isFavorite(product._id);
   const [isBursting, setIsBursting] = useState(false);
   const burstTimeoutRef = useRef(null);
@@ -28,7 +29,7 @@ function ProductCard({ product }) {
     event.stopPropagation();
 
     if (!isAuthenticated) {
-      navigate("/login");
+      navigate("/login", { state: { from: location, reason: "favorite" } });
       return;
     }
 

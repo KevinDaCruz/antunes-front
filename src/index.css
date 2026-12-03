@@ -93,6 +93,28 @@
   @apply mb-1.5 block text-sm font-extrabold text-ink;
 }
 
+/* Champ prix : sans les petites flèches natives, qui jurent avec le style. */
+input[type="number"].field {
+  appearance: textfield;
+}
+input[type="number"].field::-webkit-inner-spin-button,
+input[type="number"].field::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+
+/* Barres de recherche : sans la croix grise ajoutée par Chrome et Safari. */
+input[type="search"].field::-webkit-search-cancel-button,
+input[type="search"].field::-webkit-search-decoration {
+  appearance: none;
+}
+
+/* Zones de texte : agrandissables en hauteur seulement, pour ne pas
+   déborder de la colonne. */
+textarea.field {
+  resize: vertical;
+}
+
 /* Respecte le réglage « réduire les animations » du système. */
 @media (prefers-reduced-motion: reduce) {
   *,

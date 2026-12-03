@@ -1,12 +1,13 @@
 import { useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
-import { BadgeEuro, ShieldCheck, Store } from "lucide-react";
+import { Link, useLocation, useNavigate } from "react-router-dom";
+import { BadgeEuro, LockKeyhole, ShieldCheck, Store } from "lucide-react";
 import AuthLayout from "../components/AuthLayout";
 import { useAuth } from "../hooks/useAuth";
 import SeoHead from "../components/SeoHead";
 import PasswordInput from "../components/PasswordInput";
 import PasswordRequirements from "../components/PasswordRequirements";
 import { isPasswordValid } from "../utils/passwordRules";
+import { getReturnPath, getSignupReason } from "../utils/loginReason";
 
 const INITIAL_FORM_STATE = {
   firstName: "",
@@ -20,6 +21,8 @@ const INITIAL_FORM_STATE = {
 function Signup() {
   const { signup } = useAuth();
   const navigate = useNavigate();
+  const location = useLocation();
+  const signupReason = getSignupReason(location.state);
 
   const [formValues, setFormValues] = useState(INITIAL_FORM_STATE);
   const [acceptsTerms, setAcceptsTerms] = useState(false);
@@ -53,7 +56,7 @@ function Signup() {
       return;
     }
 
-    navigate("/account", { replace: true });
+    navigate(getReturnPath(location.state, "/account"), { replace: true });
   }
 
   return (
@@ -79,10 +82,19 @@ function Signup() {
           },
         ]}
       >
+        {signupReason ? (
+          <div className="alert-info mb-6 flex items-start gap-3" role="status">
+            <LockKeyhole
+              className="mt-0.5 size-5 shrink-0"
+              aria-hidden="true"
+            />
+            <p>{signupReason}</p>
+          </div>
+        ) : null}
         <h1 className="text-5xl">Créer un compte</h1>
         <p className="mt-2 font-medium text-ink-soft">
           Déjà inscrit ?{" "}
-          <Link to="/login" className="link">
+          <Link to="/login" state={location.state} className="link">
             Connecte-toi
           </Link>
         </p>

@@ -55,8 +55,8 @@ describe("Catalog", () => {
     renderWithProviders(<Catalog />);
     await screen.findByText(/4 annonces/i);
 
-    const conditionSelect = screen.getByLabelText("État");
-    await user.selectOptions(conditionSelect, "Occasion");
+    await user.click(screen.getByLabelText("État"));
+    await user.click(screen.getByRole("option", { name: "Occasion" }));
 
     expect(
       screen.getByText("Aucune annonce ne correspond"),
