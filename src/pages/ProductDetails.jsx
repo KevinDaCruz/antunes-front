@@ -5,6 +5,7 @@ import { useProducts } from "../hooks/useProducts";
 import { apiRequest, ApiError } from "../utils/apiClient";
 import { formatPrice } from "../utils/formatPrice";
 import { buildProductStructuredData } from "../utils/structuredData";
+import { hasRealPhoto, isCatalogPhoto } from "../utils/productPhoto";
 import SeoHead from "../components/SeoHead";
 import PageLoader from "../components/PageLoader";
 import ProductVisual from "../components/ProductVisual";
@@ -196,10 +197,23 @@ function ProductDetails() {
             product={product}
             className="aspect-square overflow-hidden rounded-3xl brutal"
             illustrationClassName="!size-[62%] -rotate-6"
+            sizes="(min-width: 1024px) 640px, 100vw"
+            priority
           >
-            <p className="absolute bottom-5 left-5 rounded-full border-2 border-ink bg-white px-3 py-1 text-xs font-bold text-ink">
-              Illustration · photos du vendeur bientôt disponibles
-            </p>
+            {isCatalogPhoto(product.imageUrl) ? (
+              // Photos sous licence libre : la licence impose de citer
+              // l'auteur, d'où le lien vers la page des crédits.
+              <Link
+                to="/credits-photos"
+                className="absolute bottom-5 left-5 rounded-full border-2 border-ink bg-white px-3 py-1 text-xs font-bold text-ink hover:bg-yellow"
+              >
+                Photo d&apos;illustration · crédits
+              </Link>
+            ) : hasRealPhoto(product.imageUrl) ? null : (
+              <p className="absolute bottom-5 left-5 rounded-full border-2 border-ink bg-white px-3 py-1 text-xs font-bold text-ink">
+                Illustration · photos du vendeur bientôt disponibles
+              </p>
+            )}
           </ProductVisual>
 
           <section
@@ -239,7 +253,7 @@ function ProductDetails() {
             <div className="flex flex-wrap gap-2">
               <ConditionBadge condition={product.condition} />
               {isSold ? (
-                <span className="rounded-full border-2 border-ink bg-ink px-2.5 py-0.5 text-xs font-extrabold text-cream">
+                <span className="rounded-full border-2 border-ink bg-pink px-2.5 py-0.5 text-xs font-extrabold text-ink uppercase">
                   Vendu
                 </span>
               ) : null}

@@ -22,6 +22,7 @@ const VerifyEmail = lazy(() => import("./pages/VerifyEmail"));
 const LegalNotice = lazy(() => import("./pages/LegalNotice"));
 const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
 const PrivacyRequest = lazy(() => import("./pages/PrivacyRequest"));
+const PhotoCredits = lazy(() => import("./pages/PhotoCredits"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 function withSuspense(element) {
@@ -83,6 +84,10 @@ export const routes = [
           {
             path: "/mes-donnees",
             element: withSuspense(<PrivacyRequest />),
+          },
+          {
+            path: "/credits-photos",
+            element: withSuspense(<PhotoCredits />),
           },
           {
             element: <RequireAuth />,

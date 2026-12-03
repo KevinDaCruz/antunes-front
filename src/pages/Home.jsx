@@ -15,10 +15,7 @@ import ConditionBadge from "../components/ConditionBadge";
 import SeoHead from "../components/SeoHead";
 import { useProducts } from "../hooks/useProducts";
 import { HEADER_CATEGORIES } from "../constants/navigation";
-import {
-  getCategoryIllustration,
-  getCategoryStyle,
-} from "../constants/categories";
+import { getCategoryPhoto, getCategoryStyle } from "../constants/categories";
 
 const LATEST_PRODUCTS_COUNT = 8;
 const QUICK_SEARCHES = ["iPhone", "MacBook", "PS5", "RTX", "AirPods"];
@@ -173,12 +170,17 @@ function Home() {
         >
           <div className="row-span-2 flex flex-col justify-between rounded-2xl bg-sky p-6 pb-24 brutal">
             <ConditionBadge condition="Reconditionné" />
+            {/* Vraies photos du catalogue de démonstration. Chargement
+                différé : la vitrine est masquée sur mobile, où elle ne doit
+                rien télécharger. */}
             <img
-              src="/illustrations/smartphones.svg"
+              src="/products/iphone-15-pro-400.webp"
               alt=""
-              width="224"
-              height="224"
-              className="mx-auto my-4 size-56 -rotate-6"
+              width="400"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              className="mx-auto my-4 size-56 -rotate-3"
             />
             <div>
               <p className="text-sm font-bold">iPhone 15 Pro</p>
@@ -187,26 +189,30 @@ function Home() {
           </div>
           <div className="rounded-2xl bg-mint p-5 brutal">
             <img
-              src="/illustrations/consoles.svg"
+              src="/products/ps5-slim-400.webp"
               alt=""
-              width="128"
-              height="128"
+              width="400"
+              height="400"
+              loading="lazy"
+              decoding="async"
               className="mx-auto size-32 rotate-3"
             />
             <p className="mt-2 text-sm font-bold">
-              PS5 Slim · <span className="font-black">400 €</span>
+              PS5 · <span className="font-black">400 €</span>
             </p>
           </div>
           <div className="rounded-2xl bg-yellow p-5 brutal">
             <img
-              src="/illustrations/cartes-graphiques.svg"
+              src="/products/rtx-4070-400.webp"
               alt=""
-              width="128"
-              height="128"
+              width="400"
+              height="400"
+              loading="lazy"
+              decoding="async"
               className="mx-auto size-32 -rotate-3"
             />
             <p className="mt-2 text-sm font-bold">
-              RTX 4070 · <span className="font-black">430 €</span>
+              RTX 4070 · <span className="font-black">499 €</span>
             </p>
           </div>
           <div className="absolute -bottom-7 -left-8 flex rotate-[-4deg] items-center gap-3 rounded-2xl bg-white p-4 brutal">
@@ -265,12 +271,13 @@ function Home() {
                 className={`group flex flex-col items-center gap-3 rounded-2xl p-4 pb-5 text-center text-ink brutal press ${getCategoryStyle(category).tint}`}
               >
                 <img
-                  src={getCategoryIllustration(category)}
+                  src={getCategoryPhoto(category)}
                   alt=""
-                  width="80"
-                  height="80"
+                  width="400"
+                  height="400"
                   loading="lazy"
-                  className={`size-20 transition group-hover:scale-110 ${index % 2 ? "rotate-3" : "-rotate-3"}`}
+                  decoding="async"
+                  className={`size-24 object-contain drop-shadow-[0_6px_6px_rgb(0_0_0/0.18)] transition group-hover:scale-110 ${index % 2 ? "rotate-3" : "-rotate-3"}`}
                 />
                 <span className="text-[15px] font-extrabold">{category}</span>
               </Link>

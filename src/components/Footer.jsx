@@ -27,6 +27,7 @@ const LEGAL_LINKS = [
   { to: "/mentions-legales", label: "Mentions légales" },
   { to: "/confidentialite", label: "Politique de confidentialité" },
   { to: "/mes-donnees", label: "Mes données personnelles" },
+  { to: "/credits-photos", label: "Crédits photos" },
 ];
 
 const LINK = "font-semibold hover:text-pink hover:underline";

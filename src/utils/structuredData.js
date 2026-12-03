@@ -5,6 +5,21 @@ const CONDITIONS = {
   Reconditionné: "https://schema.org/RefurbishedCondition",
 };
 
+// Les moteurs de recherche attendent une adresse d'image absolue. En cas
+// d'adresse inattendue, on garde la valeur telle quelle plutôt que de
+// faire échouer l'affichage de la fiche produit.
+function toAbsoluteUrl(path, base) {
+  if (!path) {
+    return undefined;
+  }
+
+  try {
+    return new URL(path, base).href;
+  } catch {
+    return path;
+  }
+}
+
 export function buildProductStructuredData(product, url) {
   return {
     "@context": "https://schema.org",
@@ -13,7 +28,7 @@ export function buildProductStructuredData(product, url) {
     brand: { "@type": "Brand", name: product.brand },
     category: product.category,
     description: product.description,
-    image: product.imageUrl,
+    image: toAbsoluteUrl(product.imageUrl, url),
     offers: {
       "@type": "Offer",
       url,

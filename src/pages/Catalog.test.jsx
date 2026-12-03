@@ -73,4 +73,35 @@ describe("Catalog", () => {
 
     expect(await screen.findByText(/4 annonces/i)).toBeInTheDocument();
   });
+
+  it("shows 24 listings first, then the next ones on demand", async () => {
+    const manyProducts = Array.from({ length: 30 }, (_, index) => ({
+      ...DEMO_PRODUCTS[1],
+      _id: `bulk-${index}`,
+      name: `Annonce ${index + 1}`,
+    }));
+    globalThis.fetch = createApiMock([
+      {
+        ...listProductsRoute,
+        handler: () => ({ status: 200, json: { products: manyProducts } }),
+      },
+    ]);
+    const user = userEvent.setup();
+    renderWithProviders(<Catalog />);
+
+    expect(await screen.findByText(/30 annonces/i)).toBeInTheDocument();
+    expect(screen.getAllByRole("article")).toHaveLength(24);
+    expect(
+      screen.getByText("24 annonces affichées sur 30"),
+    ).toBeInTheDocument();
+
+    await user.click(
+      screen.getByRole("button", { name: "Afficher plus d'annonces" }),
+    );
+
+    expect(screen.getAllByRole("article")).toHaveLength(30);
+    expect(
+      screen.queryByRole("button", { name: "Afficher plus d'annonces" }),
+    ).toBeNull();
+  });
 });

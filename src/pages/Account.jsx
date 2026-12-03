@@ -331,7 +331,7 @@ function Account() {
                         </td>
                         <td>
                           {product.status === "sold" ? (
-                            <span className="rounded-full border-2 border-ink bg-ink px-2.5 py-0.5 text-xs font-extrabold text-cream">
+                            <span className="rounded-full border-2 border-ink bg-pink px-2.5 py-0.5 text-xs font-extrabold text-ink uppercase">
                               Vendu
                             </span>
                           ) : product.status === "withdrawn" ? (

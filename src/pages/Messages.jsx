@@ -1,11 +1,8 @@
 import { useCallback, useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Send } from "lucide-react";
+import ProductVisual from "../components/ProductVisual";
 import SeoHead from "../components/SeoHead";
-import {
-  getCategoryIllustration,
-  getCategoryStyle,
-} from "../constants/categories";
 import { useAuth } from "../hooks/useAuth";
 import { apiRequest, ApiError } from "../utils/apiClient";
 
@@ -163,7 +160,6 @@ function Messages() {
               const lastMessage =
                 conversation.messages[conversation.messages.length - 1];
               const isActive = conversation._id === activeConversation?._id;
-              const { tint } = getCategoryStyle(conversation.product?.category);
 
               return (
                 <li key={conversation._id}>
@@ -177,19 +173,13 @@ function Messages() {
                       setSearchParams({ conversationId: conversation._id })
                     }
                   >
-                    <span
-                      className={`grid size-12 shrink-0 place-items-center rounded-xl border-2 border-ink ${tint}`}
-                    >
-                      <img
-                        src={getCategoryIllustration(
-                          conversation.product?.category,
-                        )}
-                        alt=""
-                        width="36"
-                        height="36"
-                        className="size-9"
-                      />
-                    </span>
+                    {/* La photo du produit, ou l'illustration de sa
+                        catégorie s'il n'en a pas. */}
+                    <ProductVisual
+                      product={conversation.product ?? {}}
+                      className="size-12 shrink-0 overflow-hidden rounded-xl border-2 border-ink"
+                      sizes="48px"
+                    />
                     <span className="min-w-0">
                       <span className="block truncate font-extrabold">
                         {otherParticipant?.pseudo}

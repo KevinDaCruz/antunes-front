@@ -62,6 +62,11 @@ function LegalNotice() {
         Les marques citées dans les annonces appartiennent à leurs propriétaires
         respectifs.
       </p>
+      <p>
+        Les photos des annonces de démonstration sont publiées sous licence
+        libre par leurs auteurs : voir les{" "}
+        <Link to="/credits-photos">crédits photos</Link>.
+      </p>
 
       <h2>Données personnelles</h2>
       <p>

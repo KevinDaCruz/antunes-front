@@ -2,6 +2,8 @@ import { beforeEach, describe, expect, it } from "vitest";
 import { renderWithProviders, screen } from "../test/test-utils";
 import LegalNotice from "./LegalNotice";
 import PrivacyPolicy from "./PrivacyPolicy";
+import PhotoCredits from "./PhotoCredits";
+import credits from "../data/photoCredits.json";
 import { createApiMock } from "../test/mockApi";
 
 describe("Legal pages", () => {
@@ -45,5 +47,19 @@ describe("Legal pages", () => {
     expect(
       screen.getByRole("link", { name: "formulaire de demande" }),
     ).toHaveAttribute("href", "/mes-donnees");
+  });
+
+  it("credits the author and the licence of every catalog photo", () => {
+    renderWithProviders(<PhotoCredits />);
+    const entries = Object.values(credits);
+
+    expect(
+      screen.getByRole("heading", {
+        name: `Liste des photos (${entries.length})`,
+      }),
+    ).toBeInTheDocument();
+    expect(screen.getAllByRole("link", { name: "source" })).toHaveLength(
+      entries.length,
+    );
   });
 });

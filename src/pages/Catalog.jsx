@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { SlidersHorizontal } from "lucide-react";
 import ProductCard from "../components/ProductCard";
@@ -7,6 +7,10 @@ import { useProducts } from "../hooks/useProducts";
 import { HEADER_CATEGORIES } from "../constants/navigation";
 
 const CONDITIONS = ["Neuf", "Reconditionné", "Bon état", "Occasion"];
+
+// Les annonces s'affichent par paquets, comme sur les grandes places de
+// marché : la page reste légère et les photos se chargent au fil du défilement.
+const PAGE_SIZE = 24;
 
 const SORT_LABELS = {
   recent: "Plus récents",
@@ -67,6 +71,21 @@ function Catalog() {
 
     return result;
   }, [products, category, condition, searchQuery, sortBy]);
+
+  // Revient au premier paquet dès que la recherche ou un filtre change.
+  const filtersKey = searchParams.toString();
+  const [pagination, setPagination] = useState({
+    key: filtersKey,
+    count: PAGE_SIZE,
+  });
+  const visibleCount =
+    pagination.key === filtersKey ? pagination.count : PAGE_SIZE;
+  const visibleProducts = filteredProducts.slice(0, visibleCount);
+  const remainingCount = filteredProducts.length - visibleProducts.length;
+
+  function handleShowMore() {
+    setPagination({ key: filtersKey, count: visibleCount + PAGE_SIZE });
+  }
 
   const resultsCount = `${filteredProducts.length} annonce${
     filteredProducts.length > 1 ? "s" : ""
@@ -191,11 +210,28 @@ function Catalog() {
               </p>
             </div>
           ) : (
-            <div className="mt-6 grid grid-cols-2 gap-5 md:gap-7 xl:grid-cols-3">
-              {filteredProducts.map((product) => (
-                <ProductCard key={product._id} product={product} />
-              ))}
-            </div>
+            <>
+              <div className="mt-6 grid grid-cols-2 gap-5 md:gap-7 xl:grid-cols-3">
+                {visibleProducts.map((product) => (
+                  <ProductCard key={product._id} product={product} />
+                ))}
+              </div>
+              {remainingCount > 0 ? (
+                <div className="mt-10 flex flex-col items-center gap-3">
+                  <p className="text-sm font-bold text-ink-muted">
+                    {visibleProducts.length} annonces affichées sur{" "}
+                    {filteredProducts.length}
+                  </p>
+                  <button
+                    type="button"
+                    className="btn-white"
+                    onClick={handleShowMore}
+                  >
+                    Afficher plus d&apos;annonces
+                  </button>
+                </div>
+              ) : null}
+            </>
           )}
         </section>
       </div>

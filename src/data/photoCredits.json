@@ -1,0 +1,902 @@
+{
+  "iphone-15-pro": {
+    "product": "iPhone 15 Pro",
+    "title": "IPhone 15 pro.png",
+    "author": "Ka Kit Pang",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_15_pro.png",
+    "modified": true
+  },
+  "raspberry-pi-4": {
+    "product": "Raspberry Pi 4 Model B",
+    "title": "Raspberry Pi 4 Model B - Side.jpg",
+    "author": "Laserlicht",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Side.jpg",
+    "modified": true
+  },
+  "ps5-slim": {
+    "product": "Console Sony PlayStation 5 + manette",
+    "title": "PlayStation 5 and DualSense (2).jpg",
+    "author": "Osh33m",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense_(2).jpg",
+    "modified": true
+  },
+  "lot-mega-drive": {
+    "product": "Lot de 10 jeux Mega Drive en boîte",
+    "title": "Stockholms Spelmuseum by BugWarp (38).jpg",
+    "author": "BugWarp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stockholms_Spelmuseum_by_BugWarp_(38).jpg",
+    "modified": true
+  },
+  "iphone-13": {
+    "product": "iPhone 13 128 Go Bleu",
+    "title": "IPhone 13 camera lens group.jpg",
+    "author": "人工知能",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_13_camera_lens_group.jpg",
+    "modified": false
+  },
+  "iphone-12-mini": {
+    "product": "iPhone 12 mini 64 Go",
+    "title": "IPhone 12 Mini - 6.jpg",
+    "author": "KKPCW（Kyu3）",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_12_Mini_-_6.jpg",
+    "modified": true
+  },
+  "iphone-se-2020": {
+    "product": "iPhone SE (2e génération) 64 Go (PRODUCT)RED",
+    "title": "IPhone SE (2020) Product Red.jpg",
+    "author": "Seth Whales",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_SE_(2020)_Product_Red.jpg",
+    "modified": true
+  },
+  "iphone-14": {
+    "product": "iPhone 14 128 Go",
+    "title": "IPhone 14 Pro Deep Purple.jpg",
+    "author": "iGeeksBlog",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_14_Pro_Deep_Purple.jpg",
+    "modified": true
+  },
+  "galaxy-s23": {
+    "product": "Samsung Galaxy S23 Ultra 256 Go Lavande",
+    "title": "Samsung Galaxy S23 Ultra, 512 GB, Lavender 20230416 HOF00318 RAW-Export cens.png",
+    "author": "PantheraLeo1359531",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S23_Ultra,_512_GB,_Lavender_20230416_HOF00318_RAW-Export_cens.png",
+    "modified": false
+  },
+  "galaxy-s21": {
+    "product": "Samsung Galaxy S21 5G 128 Go",
+    "title": "Samsung Galaxy S21 FE.jpg",
+    "author": "Gannu03",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S21_FE.jpg",
+    "modified": true
+  },
+  "galaxy-z-flip-4": {
+    "product": "Samsung Galaxy Z Flip4 128 Go Or rose",
+    "title": "Samsung Galaxy Z Flip 4.jpg",
+    "author": "Hajoon0102",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Z_Flip_4.jpg",
+    "modified": true
+  },
+  "pixel-7": {
+    "product": "Google Pixel 7 Pro 128 Go Vert sauge",
+    "title": "Google Pixel 7 20230416 HOF00377 RAW-Export.png",
+    "author": "PantheraLeo1359531",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_7_20230416_HOF00377_RAW-Export.png",
+    "modified": true
+  },
+  "pixel-6a": {
+    "product": "Google Pixel 6a Craie",
+    "title": "Google Pixel 6a back.jpg",
+    "author": "Nisiguti",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_6a_back.jpg",
+    "modified": true
+  },
+  "fairphone-4": {
+    "product": "Fairphone 4 256 Go",
+    "title": "Fairphone rückseite.jpg",
+    "author": "Mirko Grünenthal",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Fairphone_r%C3%BCckseite.jpg",
+    "modified": true
+  },
+  "xiaomi-redmi-note-12": {
+    "product": "Xiaomi Redmi Note 12 128 Go Menthe",
+    "title": "Redmi Note 12 back.jpg",
+    "author": "Maksdroider",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Redmi_Note_12_back.jpg",
+    "modified": true
+  },
+  "macbook-air-m1": {
+    "product": "MacBook Air M1 13\" 8 Go / 256 Go Gris sidéral",
+    "title": "Macbook Air 2020 (M1).jpg",
+    "author": "Jelican9",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Macbook_Air_2020_(M1).jpg",
+    "modified": true
+  },
+  "macbook-pro-14-m1-pro": {
+    "product": "MacBook Pro 14\" M1 Pro 16 Go / 512 Go",
+    "title": "MacBook Pro 16 (M1 Pro, 2021) - Wikipedia.jpg",
+    "author": "Premeditated",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_16_(M1_Pro,_2021)_-_Wikipedia.jpg",
+    "modified": true
+  },
+  "thinkpad-x1-carbon": {
+    "product": "Lenovo ThinkPad X1 Carbon Gen 9",
+    "title": "Lenovo ThinkPad X1 Ultrabook (Nov 16, 2012).png",
+    "author": "Intel Free Press",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_X1_Ultrabook_(Nov_16,_2012).png",
+    "modified": true
+  },
+  "thinkpad-t480": {
+    "product": "Lenovo ThinkPad T480",
+    "title": "Lenovo ThinkPad T460.png",
+    "author": "AnVuong1222004 (7)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_T460.png",
+    "modified": true
+  },
+  "dell-xps-13": {
+    "product": "Dell XPS 13 9310",
+    "title": "Dell XPS 13 9350.jpg",
+    "author": "Green-Curtain",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dell_XPS_13_9350.jpg",
+    "modified": true
+  },
+  "asus-rog-zephyrus-g14": {
+    "product": "ASUS ROG Zephyrus G14 RTX 3060",
+    "title": "Der ASUS ROG Strix Scar-Laptop im Hands-on (极客湾Geekerwan) 06.png",
+    "author": "极客湾Geekerwan",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Der_ASUS_ROG_Strix_Scar-Laptop_im_Hands-on_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_06.png",
+    "modified": true
+  },
+  "hp-elitebook-840": {
+    "product": "HP EliteBook 840 G6",
+    "title": "HP EliteBook 840 G8.png",
+    "author": "Infinatious",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HP_EliteBook_840_G8.png",
+    "modified": true
+  },
+  "surface-laptop-4": {
+    "product": "Microsoft Surface Laptop 4 13,5\"",
+    "title": "A platinum Microsoft Surface Laptop Go.jpg",
+    "author": "Ckazemi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_platinum_Microsoft_Surface_Laptop_Go.jpg",
+    "modified": true
+  },
+  "chromebook-acer": {
+    "product": "Acer Chromebook Spin 314 Bleu",
+    "title": "Acer Chromebook C7.jpg",
+    "author": "Alvin Trusty",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Acer_Chromebook_C7.jpg",
+    "modified": true
+  },
+  "mac-mini-m2": {
+    "product": "Mac mini M2 8 Go / 256 Go",
+    "title": "Mac mini (M4, 2024) - Backside.jpg",
+    "author": "AzureSaturn",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Mac_mini_(M4,_2024)_-_Backside.jpg",
+    "modified": true
+  },
+  "imac-24-m1": {
+    "product": "iMac 24\" M1 Bleu",
+    "title": "M1 iMac blue model (cropped).jpg",
+    "author": "Jelican9",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:M1_iMac_blue_model_(cropped).jpg",
+    "modified": true
+  },
+  "dell-optiplex-7070": {
+    "product": "Dell OptiPlex 3070 SFF Core i5",
+    "title": "Dell OptiPlex 3060 SFF.jpg",
+    "author": "TheDragonFire300",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dell_OptiPlex_3060_SFF.jpg",
+    "modified": true
+  },
+  "pc-gamer-ryzen": {
+    "product": "PC gamer Ryzen 5 5600X / RTX 3070",
+    "title": "Gaming-PC 20240426 HOF2508-HDR RAW-Export.png",
+    "author": "PantheraLeo1359531",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2508-HDR_RAW-Export.png",
+    "modified": true
+  },
+  "thinkcentre-m715q": {
+    "product": "Lenovo ThinkCentre M715q Tiny",
+    "title": "P5300590 Lenovo ThinkCentre m715q connectors.webp",
+    "author": "Alexey Vazhnov",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:P5300590_Lenovo_ThinkCentre_m715q_connectors.webp",
+    "modified": true
+  },
+  "raspberry-pi-3": {
+    "product": "Raspberry Pi 3 Model B",
+    "title": "Raspberry Pi 3 B+ (39906369025).png",
+    "author": "Gareth Halfacree from Bradford, UK",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_3_B%2B_(39906369025).png",
+    "modified": true
+  },
+  "arduino-uno": {
+    "product": "Arduino Uno R3",
+    "title": "Arduino Uno - R3.jpg",
+    "author": "SparkFun Electronics from Boulder, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arduino_Uno_-_R3.jpg",
+    "modified": true
+  },
+  "ryzen-7-5800x3d": {
+    "product": "AMD Ryzen 7 5800X3D",
+    "title": "AMD Ryzen 7 1800X.jpg",
+    "author": "Brian Wong",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_7_1800X.jpg",
+    "modified": true
+  },
+  "ryzen-5-3600": {
+    "product": "AMD Ryzen 5 3600",
+    "title": "AMD@7nm(12nmIO)@Zen2@Matisse@Ryzen 5 3600@100-000000031 BF 1923SUT 9HM6935R90062 DSCx1.jpg",
+    "author": "Fritzchens Fritz",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:AMD@7nm(12nmIO)@Zen2@Matisse@Ryzen_5_3600@100-000000031_BF_1923SUT_9HM6935R90062_DSCx1.jpg",
+    "modified": true
+  },
+  "crucial-ddr4-sodimm": {
+    "product": "Barrette Crucial DDR4 SO-DIMM 8 Go 2666 MHz",
+    "title": "DDR 4 RAM SO-DIMM 16GB by Micron-top front PNr°0840.jpg",
+    "author": "D-Kuru",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DDR_4_RAM_SO-DIMM_16GB_by_Micron-top_front_PNr%C2%B00840.jpg",
+    "modified": true
+  },
+  "corsair-vengeance-ddr4": {
+    "product": "Corsair Vengeance LPX DDR4 16 Go (2x8) 3200 MHz",
+    "title": "2*8Go DDR4 Corsair - 2018-05-08.jpg",
+    "author": "Bretwa",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2*8Go_DDR4_Corsair_-_2018-05-08.jpg",
+    "modified": true
+  },
+  "asus-tuf-b550": {
+    "product": "Carte mère ASUS TUF Gaming X570-Plus",
+    "title": "ASUS TUF B450-PLUS GAMING 20181221.jpg",
+    "author": "Tiia Monto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ASUS_TUF_B450-PLUS_GAMING_20181221.jpg",
+    "modified": true
+  },
+  "corsair-rm750": {
+    "product": "Alimentation Corsair CX600M 600 W",
+    "title": "Corsair CX600M 5 2019-05-06.jpg",
+    "author": "FASTILY",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corsair_CX600M_5_2019-05-06.jpg",
+    "modified": true
+  },
+  "noctua-nh-d15": {
+    "product": "Ventirad Noctua NH-D15",
+    "title": "NH-D15 with classic fans.jpg",
+    "author": "Kaleb Kloppe",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:NH-D15_with_classic_fans.jpg",
+    "modified": true
+  },
+  "rtx-3080-fe": {
+    "product": "Gigabyte GeForce RTX 3080 Eagle 10 Go",
+    "title": "Gigabyte GeForce RTX 3090 Eagle OC 24G, 24576 MiB GDDR6X liegend Front 20201114.jpg",
+    "author": "Penis",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gigabyte_GeForce_RTX_3090_Eagle_OC_24G,_24576_MiB_GDDR6X_liegend_Front_20201114.jpg",
+    "modified": true
+  },
+  "rtx-3060": {
+    "product": "NVIDIA GeForce RTX 3060 12 Go",
+    "title": "Zotac GeForce RTX 3060 12GB VRAM LHR video card.jpg",
+    "author": "Qurren",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zotac_GeForce_RTX_3060_12GB_VRAM_LHR_video_card.jpg",
+    "modified": true
+  },
+  "rtx-4070": {
+    "product": "Gigabyte GeForce RTX 4070 Aero OC 12 Go",
+    "title": "2023 Gigabyte GeForce RTX 4070 Aero OC 12GB (3).jpg",
+    "author": "Jacek Halicki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Gigabyte_GeForce_RTX_4070_Aero_OC_12GB_(3).jpg",
+    "modified": true
+  },
+  "gtx-1080": {
+    "product": "NVIDIA GeForce GTX 1080 8 Go",
+    "title": "Nvidia GeForce GTX 1080 Ti Founders Edition unpacking (26811932583).jpg",
+    "author": "Manifest Interactive from Portland, OR, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nvidia_GeForce_GTX_1080_Ti_Founders_Edition_unpacking_(26811932583).jpg",
+    "modified": true
+  },
+  "gtx-1660": {
+    "product": "Gigabyte GeForce GTX 1660 Super OC 6 Go",
+    "title": "Gigabyte GTX 1660 Ti graphics card (51993493927).jpg",
+    "author": "Chi Ho Chan from Hong Kong",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gigabyte_GTX_1660_Ti_graphics_card_(51993493927).jpg",
+    "modified": true
+  },
+  "msi-rtx-2070-super": {
+    "product": "MSI GeForce RTX 2070 Super Gaming X Trio",
+    "title": "2023 MSI GeForce RTX 2080 Gaming X Trio (5).jpg",
+    "author": "Jacek Halicki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_(5).jpg",
+    "modified": true
+  },
+  "rx-580": {
+    "product": "Sapphire Nitro+ Radeon RX 580 8 Go",
+    "title": "Sapphire RX 580 Nitro+.jpg",
+    "author": "Verte95",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sapphire_RX_580_Nitro%2B.jpg",
+    "modified": true
+  },
+  "rtx-2070-super": {
+    "product": "ASUS ROG Strix GeForce RTX 2070 8 Go",
+    "title": "ASUS GeForce RTX 2070 ROG STRIX Advanced - 8GB GDDR6 1632.jpg",
+    "author": "Michael Wolf (Webseite)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ASUS_GeForce_RTX_2070_ROG_STRIX_Advanced_-_8GB_GDDR6_1632.jpg",
+    "modified": true
+  },
+  "ps3-slim": {
+    "product": "Sony PlayStation 3 Slim 320 Go",
+    "title": "Sony-PlayStation-3-2001A-wController-L.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-3-2001A-wController-L.jpg",
+    "modified": true
+  },
+  "ps4-pro": {
+    "product": "Sony PlayStation 4 500 Go + manette",
+    "title": "PS4-Console-wDS4.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg",
+    "modified": true
+  },
+  "switch-oled": {
+    "product": "Nintendo Switch OLED Blanche",
+    "title": "Nintendo Switch – OLED-Modell mit gedockter Konsole 20230506 HOF01624 RAW-Export.png",
+    "author": "PantheraLeo1359531",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_%E2%80%93_OLED-Modell_mit_gedockter_Konsole_20230506_HOF01624_RAW-Export.png",
+    "modified": true
+  },
+  "switch-lite": {
+    "product": "Nintendo Switch Lite Turquoise",
+    "title": "Nintendo Switch Lite representation.png",
+    "author": "GerdeeX",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_Lite_representation.png",
+    "modified": true
+  },
+  "xbox-series-x": {
+    "product": "Microsoft Xbox Series X 1 To",
+    "title": "Xbox Series X mit Controller.jpg",
+    "author": "Der. Bellemer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_mit_Controller.jpg",
+    "modified": true
+  },
+  "xbox-series-s": {
+    "product": "Microsoft Xbox Series S 512 Go",
+    "title": "Xbox Series S with controller.jpg",
+    "author": "AsmodeanUnderscore",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xbox_Series_S_with_controller.jpg",
+    "modified": true
+  },
+  "steam-deck": {
+    "product": "Valve Steam Deck LCD 256 Go",
+    "title": "Steam Deck (front).jpg",
+    "author": "Liam Dawe/GamingOnLinux",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Steam_Deck_(front).jpg",
+    "modified": true
+  },
+  "game-boy-color": {
+    "product": "Nintendo Game Boy Color Atomic Purple",
+    "title": "Nintendo-Game-Boy-Color-FL.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Color-FL.jpg",
+    "modified": true
+  },
+  "nintendo-ds-lite": {
+    "product": "Nintendo DS Lite Noire",
+    "title": "Nintendo-DS-Lite-Black-Open.jpg",
+    "author": "Evan-Amos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Lite-Black-Open.jpg",
+    "modified": true
+  },
+  "pokemon-rouge": {
+    "product": "Pokémon Version Rouge (Game Boy)",
+    "title": "Cartucho Pokémon Edición Roja. Parte trasera.jpg",
+    "author": "MarianoBrajoy",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cartucho_Pok%C3%A9mon_Edici%C3%B3n_Roja._Parte_trasera.jpg",
+    "modified": true
+  },
+  "game-boy-tetris": {
+    "product": "Nintendo Game Boy (1989) + Tetris",
+    "title": "Game Boy with Tetris cartridge.jpg",
+    "author": "Studio Alijn",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Game_Boy_with_Tetris_cartridge.jpg",
+    "modified": true
+  },
+  "lot-2-mega-drive": {
+    "product": "Lot de 2 jeux Mega Drive (cartouches seules)",
+    "title": "Sonic & Knuckles Genesis Cartridge.jpg",
+    "author": "Julien Jorge",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sonic_%26_Knuckles_Genesis_Cartridge.jpg",
+    "modified": true
+  },
+  "nintendo-64": {
+    "product": "Console Nintendo 64 + manette rouge",
+    "title": "Nintendo 64 with Mario Kart 64 cartridge 20040725.jpg",
+    "author": "Céréales Killer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo_64_with_Mario_Kart_64_cartridge_20040725.jpg",
+    "modified": true
+  },
+  "manette-n64-bleue": {
+    "product": "Manette Nintendo 64 bleue",
+    "title": "N64-controller-blue.jpg",
+    "author": "auteur non précisé",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:N64-controller-blue.jpg",
+    "modified": true
+  },
+  "lot-cartouches-nes": {
+    "product": "Lot de cartouches NES",
+    "title": "Nintendo NES Cartridges (17082182711).jpg",
+    "author": "Tony Webster from Portland, Oregon, United States",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo_NES_Cartridges_(17082182711).jpg",
+    "modified": false
+  },
+  "lot-pokemon-rbj": {
+    "product": "Lot Pokémon Rouge, Bleu et Jaune (Game Boy)",
+    "title": "PokemonRedBlueYellowBack.jpg",
+    "author": "Kigsz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PokemonRedBlueYellowBack.jpg",
+    "modified": true
+  },
+  "dualsense": {
+    "product": "Manette Sony DualSense Blanche",
+    "title": "Playstation DualSense Controller.png",
+    "author": "Alex Cochrane",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playstation_DualSense_Controller.png",
+    "modified": true
+  },
+  "dualshock-4": {
+    "product": "Manette Sony DualShock 4 V2 Noire",
+    "title": "DualShock 4.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:DualShock_4.jpg",
+    "modified": true
+  },
+  "xbox-wireless-controller": {
+    "product": "Manette sans fil Xbox One Noire",
+    "title": "Microsoft-Xbox-One-controller.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-One-controller.jpg",
+    "modified": true
+  },
+  "joy-con": {
+    "product": "Paire de Joy-Con grises",
+    "title": "Nintendo Switch Joy-Con Controllers.png",
+    "author": "Owen1962",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_Joy-Con_Controllers.png",
+    "modified": true
+  },
+  "switch-pro-controller": {
+    "product": "Manette Nintendo Switch Pro",
+    "title": "Nintendo-Switch-Pro-Controller-FL.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg",
+    "modified": true
+  },
+  "manette-n64": {
+    "product": "Manette Nintendo 64 grise",
+    "title": "N64-Controller-Gray.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:N64-Controller-Gray.jpg",
+    "modified": true
+  },
+  "manette-snes": {
+    "product": "Manette Super Nintendo",
+    "title": "Nintendo Classic Mini Super Nintendo Entertainment System - CF.jpg",
+    "author": "Uwe Reuter",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Classic_Mini_Super_Nintendo_Entertainment_System_-_CF.jpg",
+    "modified": true
+  },
+  "samsung-980-pro": {
+    "product": "SSD Interne Samsung 980 Pro 1To",
+    "title": "Samsung 980 PRO PCIe 4.0 NVMe SSD 1TB-top PNr°0915.jpg",
+    "author": "D-Kuru",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_980_PRO_PCIe_4.0_NVMe_SSD_1TB-top_PNr%C2%B00915.jpg",
+    "modified": true
+  },
+  "samsung-870-evo": {
+    "product": "SSD Samsung 870 QVO 1 To SATA",
+    "title": "Samsung 870 QVO 8TB SATA 2,5 Zoll Internes Solid State Drive (SSD) (MZ-77Q8T0BW) 20211008 SSD023 corr.png",
+    "author": "PantheraLeo1359531",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_870_QVO_8TB_SATA_2,5_Zoll_Internes_Solid_State_Drive_(SSD)_(MZ-77Q8T0BW)_20211008_SSD023_corr.png",
+    "modified": true
+  },
+  "wd-sn850x-8to": {
+    "product": "SSD WD Black SN850X 8 To NVMe",
+    "title": "Western Digital SN850X NVME solid state drive 8TB front side.jpg",
+    "author": "4300streetcar",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Western_Digital_SN850X_NVME_solid_state_drive_8TB_front_side.jpg",
+    "modified": true
+  },
+  "crucial-mx500": {
+    "product": "SSD Crucial MX500 1 To SATA",
+    "title": "Crucial SSD MX300 525GB-8478.jpg",
+    "author": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Crucial_SSD_MX300_525GB-8478.jpg",
+    "modified": true
+  },
+  "samsung-t7": {
+    "product": "SSD externe Samsung T5 1 To Rouge",
+    "title": "Samsung Portable SSD T5, Oosterflank, Rotterdam (2020).jpg",
+    "author": "Donald Trung Quoc Don",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Portable_SSD_T5,_Oosterflank,_Rotterdam_(2020).jpg",
+    "modified": true
+  },
+  "wd-my-passport": {
+    "product": "Disque dur externe WD My Passport Ultra 2 To",
+    "title": "My Passport Ultra Metal Edition-2971.jpg",
+    "author": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:My_Passport_Ultra_Metal_Edition-2971.jpg",
+    "modified": true
+  },
+  "synology-ds220": {
+    "product": "NAS Synology DS218+ (sans disques)",
+    "title": "Synology DS213+.jpg",
+    "author": "Piotr Doroszewski",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Synology_DS213%2B.jpg",
+    "modified": true
+  },
+  "sandisk-extreme-sd": {
+    "product": "Carte SD SanDisk Extreme PRO 512 Go",
+    "title": "Sandisk sdsdxp 512g a46 512gb extreme pro uhs i 1082352.png",
+    "author": "Rektal Trauma",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sandisk_sdsdxp_512g_a46_512gb_extreme_pro_uhs_i_1082352.png",
+    "modified": true
+  },
+  "tp-link-archer-ax55": {
+    "product": "Routeur TP-Link Archer AX55 Wi-Fi 6",
+    "title": "TP-Link Archer BE9700 Tri-band Wi-Fi 7 Router.jpg",
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TP-Link_Archer_BE9700_Tri-band_Wi-Fi_7_Router.jpg",
+    "modified": true
+  },
+  "netgear-orbi": {
+    "product": "Satellite Netgear Orbi",
+    "title": "Netgear Orbi 1 2017-10-23.jpg",
+    "author": "FASTILY",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Netgear_Orbi_1_2017-10-23.jpg",
+    "modified": true
+  },
+  "google-nest-wifi": {
+    "product": "Google Nest Wifi (routeur + point d'accès)",
+    "title": "Google Nest Wifi Router and Point.jpg",
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Nest_Wifi_Router_and_Point.jpg",
+    "modified": true
+  },
+  "ubiquiti-unifi-ap": {
+    "product": "Borne Ubiquiti UniFi U6 Lite",
+    "title": "Ubiquiti-unifi-wi-fi-6-lite-700x700 3 -removebg-preview.png",
+    "author": "U6 LR",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ubiquiti-unifi-wi-fi-6-lite-700x700_3_-removebg-preview.png",
+    "modified": true
+  },
+  "switch-netgear-gs308": {
+    "product": "Switch Netgear GS108 8 ports Gigabit",
+    "title": "Netgear Prosafe GS108 Gigabit Switch (2).jpg",
+    "author": "William Hook",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Netgear_Prosafe_GS108_Gigabit_Switch_(2).jpg",
+    "modified": true
+  },
+  "cle-wifi-tp-link": {
+    "product": "Clé USB Wi-Fi TP-Link TL-WN722N",
+    "title": "Tplinktlwn722nd.jpg",
+    "author": "666demon666",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tplinktlwn722nd.jpg",
+    "modified": true
+  },
+  "airpods-pro-2": {
+    "product": "Apple AirPods Pro (2e génération)",
+    "title": "AirPods Pro (2nd generation).jpg",
+    "author": "Hajoon0102",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_(2nd_generation).jpg",
+    "modified": true
+  },
+  "airpods-3": {
+    "product": "Apple AirPods (3e génération)",
+    "title": "AirPods Pro 3 with case.jpg",
+    "author": "Auggie G",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_3_with_case.jpg",
+    "modified": true
+  },
+  "sony-wh-1000xm3": {
+    "product": "Casque Sony WH-1000XM3",
+    "title": "Sony-WH-1000XM3-kabellose-Bluetooth-Noise-Cancelling-Kopfhoerer.3.jpg",
+    "author": "www.digitalpush.net",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sony-WH-1000XM3-kabellose-Bluetooth-Noise-Cancelling-Kopfhoerer.3.jpg",
+    "modified": true
+  },
+  "bose-qc35": {
+    "product": "Casque Bose QuietComfort 25",
+    "title": "Bose QuietComfort 25 Acoustic Noise Cancelling Headphones.jpg",
+    "author": "Florian Fuchs",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones.jpg",
+    "modified": true
+  },
+  "jbl-flip-5": {
+    "product": "Enceinte JBL Flip 5",
+    "title": "Głośnik JBL Flip 3.jpg",
+    "author": "Przemek Pietrak",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:G%C5%82o%C5%9Bnik_JBL_Flip_3.jpg",
+    "modified": true
+  },
+  "sonos-one": {
+    "product": "Enceinte Sonos One (Gen 2) Blanche",
+    "title": "Sonos One SL Speaker.jpg",
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sonos_One_SL_Speaker.jpg",
+    "modified": true
+  },
+  "marshall-major-iv": {
+    "product": "Casque Marshall Monitor",
+    "title": "Marshall Monitor Headphone - 5. details (2013-05-08 08.38.08 by Dave Kobrehel).jpg",
+    "author": "Dave Kobrehel from CH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marshall_Monitor_Headphone_-_5._details_(2013-05-08_08.38.08_by_Dave_Kobrehel).jpg",
+    "modified": true
+  },
+  "audio-technica-m50x": {
+    "product": "Casque Audio-Technica ATH-M50x",
+    "title": "Audio Technica ATH-M50 Headphones.jpg",
+    "author": "Fletcher6",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Audio_Technica_ATH-M50_Headphones.jpg",
+    "modified": true
+  },
+  "shure-sm58": {
+    "product": "Micro Shure SM58",
+    "title": "Shure SM58-1708032215.jpg",
+    "author": "Autom",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shure_SM58-1708032215.jpg",
+    "modified": true
+  },
+  "logitech-mx-master-3": {
+    "product": "Souris Logitech MX Master 3",
+    "title": "Logitech MX Master 3S HS11.jpg",
+    "author": "Hayden Schiff",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logitech_MX_Master_3S_HS11.jpg",
+    "modified": true
+  },
+  "magic-keyboard": {
+    "product": "Apple Magic Keyboard",
+    "title": "Apple Magic Keyboard - US remix transparent.png",
+    "author": "Fletcher, œuvre dérivée par AGreuet",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_Magic_Keyboard_-_US_remix_transparent.png",
+    "modified": true
+  },
+  "keychron-k2": {
+    "product": "Clavier mécanique Keychron 75 %",
+    "title": "Keychron K8 Non-Backlight Wireless Mechanical Keyboard (closeup).jpg",
+    "author": "Triple-green",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Keychron_K8_Non-Backlight_Wireless_Mechanical_Keyboard_(closeup).jpg",
+    "modified": true
+  },
+  "logitech-c920": {
+    "product": "Webcam Logitech C922 Pro Stream",
+    "title": "Webcam (Logitech c922).jpg",
+    "author": "Zsinytwiki",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Webcam_(Logitech_c922).jpg",
+    "modified": true
+  },
+  "apple-watch-series-7": {
+    "product": "Apple Watch Series 7 GPS 45 mm Minuit",
+    "title": "Apple Watch Series 8 Midnight Aluminium Case.jpg",
+    "author": "Terminator216",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_8_Midnight_Aluminium_Case.jpg",
+    "modified": true
+  },
+  "kindle-paperwhite": {
+    "product": "Liseuse Kindle Paperwhite 11e génération",
+    "title": "2023 Amazon Kindle Paperwhite (3).jpg",
+    "author": "Jacek Halicki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Amazon_Kindle_Paperwhite_(3).jpg",
+    "modified": true
+  },
+  "ipad-9": {
+    "product": "iPad 10,2\" (9e génération) 64 Go Argent",
+    "title": "IPad 9.7-inch.png",
+    "author": "Jem Riggs",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IPad_9.7-inch.png",
+    "modified": false
+  },
+  "airpods-max": {
+    "product": "Apple AirPods Max Gris sidéral",
+    "title": "Apple airpods max 3.jpg",
+    "author": "Arne Müseler",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_airpods_max_3.jpg",
+    "modified": true
+  }
+}

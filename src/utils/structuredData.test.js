@@ -36,4 +36,22 @@ describe("buildProductStructuredData", () => {
     expect(data.offers.availability).toBe("https://schema.org/SoldOut");
     expect(data.offers.itemCondition).toBe("https://schema.org/UsedCondition");
   });
+
+  it("gives search engines an absolute photo address", () => {
+    const data = buildProductStructuredData(
+      { ...PRODUCT, imageUrl: "/products/iphone-15-pro.webp" },
+      "https://antunes.test/product/1",
+    );
+
+    expect(data.image).toBe("https://antunes.test/products/iphone-15-pro.webp");
+  });
+
+  it("never breaks the page when the page address is unusual", () => {
+    const data = buildProductStructuredData(
+      { ...PRODUCT, imageUrl: "/products/iphone-15-pro.webp" },
+      "",
+    );
+
+    expect(data.image).toBe("/products/iphone-15-pro.webp");
+  });
 });

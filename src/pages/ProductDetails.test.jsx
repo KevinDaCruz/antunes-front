@@ -25,6 +25,11 @@ const PRODUCTS_BY_ID = {
     _id: "my-product",
     seller: { _id: DEMO_USER.id, pseudo: DEMO_USER.pseudo },
   },
+  "photo-product": {
+    ...DEMO_PRODUCTS[1],
+    _id: "photo-product",
+    imageUrl: "/products/raspberry-pi-4.webp",
+  },
   "product-with-fee": {
     ...DEMO_PRODUCTS[0],
     _id: "product-with-fee",
@@ -162,6 +167,21 @@ describe("ProductDetails", () => {
     expect(
       await screen.findByText("Connexion, retour vers /product/product-1"),
     ).toBeInTheDocument();
+  });
+
+  it("links a catalog photo to its credits", async () => {
+    globalThis.fetch = createApiMock(productRoutes);
+    renderProductDetails("photo-product");
+
+    expect(
+      await screen.findByRole("img", { name: "Raspberry Pi 4 Model B" }),
+    ).toHaveAttribute("loading", "eager");
+    expect(
+      screen.getByRole("link", { name: "Photo d'illustration · crédits" }),
+    ).toHaveAttribute("href", "/credits-photos");
+    expect(
+      screen.queryByText(/photos du vendeur bientôt disponibles/),
+    ).toBeNull();
   });
 
   it("shows a loader while the product is loading", () => {

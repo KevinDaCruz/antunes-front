@@ -54,37 +54,40 @@ function ProductCard({ product }) {
         product={product}
         className="aspect-[4/3.4] border-b-3 border-ink"
         illustrationClassName="transition duration-300 group-hover:-rotate-3 group-hover:scale-105"
+        photoClassName="transition duration-300 group-hover:scale-105"
       >
-        <div className="absolute bottom-3 left-3 flex gap-1.5">
+        <div className="absolute top-3 left-3 flex gap-1.5">
           <ConditionBadge condition={product.condition} />
           {/* Un article vendu peut rester visible dans les favoris. */}
           {product.status === "sold" ? (
-            <span className="rounded-full border-2 border-ink bg-ink px-2.5 py-0.5 text-xs font-extrabold text-cream">
+            <span className="rounded-full border-2 border-ink bg-pink px-2.5 py-0.5 text-xs font-extrabold text-ink uppercase">
               Vendu
             </span>
           ) : null}
         </div>
-      </ProductVisual>
 
-      <button
-        type="button"
-        className={`absolute top-3 right-3 z-10 grid size-9 place-items-center rounded-full border-2 border-ink text-ink transition hover:bg-pink ${
-          productIsFavorite ? "bg-pink" : "bg-white"
-        } ${isBursting ? "scale-125" : ""}`}
-        aria-label={
-          productIsFavorite
-            ? "Retirer des favoris"
-            : "Ajouter l'article aux favoris"
-        }
-        aria-pressed={productIsFavorite}
-        onClick={handleFavoriteClick}
-      >
-        <Heart
-          className="size-4.5"
-          fill={productIsFavorite ? "currentColor" : "none"}
-          aria-hidden="true"
-        />
-      </button>
+        {/* Le cœur en bas à droite, sous le pouce sur mobile ; l'état en
+            haut à gauche, lu en premier. */}
+        <button
+          type="button"
+          className={`absolute right-3 bottom-3 z-10 grid size-9 place-items-center rounded-full border-2 border-ink text-ink transition hover:bg-pink ${
+            productIsFavorite ? "bg-pink" : "bg-white"
+          } ${isBursting ? "scale-125" : ""}`}
+          aria-label={
+            productIsFavorite
+              ? "Retirer des favoris"
+              : "Ajouter l'article aux favoris"
+          }
+          aria-pressed={productIsFavorite}
+          onClick={handleFavoriteClick}
+        >
+          <Heart
+            className="size-4.5"
+            fill={productIsFavorite ? "currentColor" : "none"}
+            aria-hidden="true"
+          />
+        </button>
+      </ProductVisual>
 
       <div className="flex flex-1 flex-col gap-0.5 p-4">
         <p className="text-xs font-bold text-ink-muted">
